@@ -1,0 +1,34 @@
+MODBUS METER SIMULATOR - FIVE WEEKS / TEN WORKING DAYS
+
+Open Modbus-Simulator-Five-Week-Project.pdf first.
+
+Two working days per week. No work between attendance days is assumed.
+Core: three meter readings. Battery simulation is optional follow-on work.
+
+CONTENTS AND STARTING PAGES
+Page  1: Modbus Meter Simulator
+Page  2: The essential basics
+Page  3: Setup and first run
+Page  4: Understanding the working example
+Page  5: Week 1: One successful reading
+Page  6: Week 2: Three meter readings
+Page  7: Week 3: Changing values and interruptions
+Page  8: Week 4: Clear structure and repeatable checks
+Page  9: Week 5: Finish and hand over
+Page 10: Meter register guide
+Page 11: Checks and handover
+Page 12: Optional: a small battery simulation
+Page 13: Reference documents
+
+INCLUDED FILES
+references/manuals/ - three original publisher PDFs and source checksums.
+references/sdm120-subset.json - three-reading meter reference map.
+starter/ - working voltage server, client, tests and test evidence.
+requirements-training.txt - pinned dependency for the standalone project.
+progress-log.txt - editable progress and evidence template.
+
+The project brief and manuals can be read offline. Internet is needed for initial
+Python/PyModbus installation and linked online API documentation.
+Relative file links may be blocked by some PDF viewers; open the named files from the folder.
+The starter implements voltage only; extend it during the project.
+No site credentials or controller software is included.

@@ -1,0 +1,23 @@
+{
+  "profile": "sdm120_v2_4_lab_subset",
+  "source_url": "https://www.eastroneurope.com/images/uploads/products/protocol/SDM120-MODBUS_Protocol.pdf",
+  "source_pages": [1, 2, 3, 5],
+  "source_transport": "modbus_rtu",
+  "exercise_transport": "modbus_tcp",
+  "host": "127.0.0.1",
+  "port": 1502,
+  "unit_id": 1,
+  "register_space": "input",
+  "read_function_code": 4,
+  "encoding": "float32",
+  "word_order": "high_word_first",
+  "byte_order": "big_endian",
+  "register_count_per_value": 2,
+  "engineering_value_multiplier": 1,
+  "fixture_note": "Initial values are lab examples, not manufacturer defaults.",
+  "registers": [
+    {"name": "voltage", "manual_reference": 30001, "address": 0, "unit": "V", "initial_value": 230.0},
+    {"name": "current", "manual_reference": 30007, "address": 6, "unit": "A", "initial_value": 10.0},
+    {"name": "active_power", "manual_reference": 30013, "address": 12, "unit": "W", "initial_value": 2300.0}
+  ]
+}

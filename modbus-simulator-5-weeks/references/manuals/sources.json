@@ -1,0 +1,26 @@
+{
+  "downloaded_on": "2026-10-27",
+  "documents": [
+    {
+      "file": "01-Eastron-SDM120-Protocol-V2.4.pdf",
+      "publisher": "Eastron",
+      "url": "https://www.eastroneurope.com/images/uploads/products/protocol/SDM120-MODBUS_Protocol.pdf",
+      "pages": 8,
+      "sha256": "9353b6813b2de3bcc85414988c93dee3177d655168123ff5ee194908b30d3f0c"
+    },
+    {
+      "file": "02-Modbus-Application-Protocol-V1.1b3.pdf",
+      "publisher": "Modbus Organization",
+      "url": "https://www.modbus.org/file/secure/modbusprotocolspecification.pdf",
+      "pages": 50,
+      "sha256": "f80d0d7132fd035104c3f21b01026470e3310ca3d8d493d9a9737d0d32ad2eb1"
+    },
+    {
+      "file": "03-Modbus-TCP-Implementation-Guide-V1.0b.pdf",
+      "publisher": "Modbus Organization",
+      "url": "https://www.modbus.org/file/secure/messagingimplementationguide.pdf",
+      "pages": 46,
+      "sha256": "065d71170475642e82f370c648bf5135263cb20f61ce92c921add975fab6f669"
+    }
+  ]
+}

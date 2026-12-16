@@ -1,0 +1,32 @@
+SUPPLIED VOLTAGE EXAMPLE - VERIFICATION
+
+Date: 27 October 2026
+Environment: macOS 26.5.1 arm64; Python 3.12.14; PyModbus 3.16.1.
+Dependency installed from requirements-training.txt in a fresh temporary venv.
+No Edge environment, controller or physical device was used.
+
+Command (from starter/):
+python -m unittest discover -s tests -v
+
+Result: 12 passed, 0 failures, 0 errors, 0 skipped.
+
+Unit checks (5):
+- Known 230.0 V register words.
+- Zero decoding.
+- 230.2 V float example.
+- Rejection of an incorrect word count.
+- Actual PyModbus encoding and unit ID.
+
+Local TCP checks (7):
+- Repeated voltage reads over one connection.
+- Unsupported address returns an error.
+- Holding-register reads do not expose the input measurement.
+- Write rejected; voltage remains unchanged.
+- Unknown unit ID does not return unit 1 data.
+- Client program prints [17254, 0] and 230.0 V.
+- Server stopped: clear error and nonzero exit; restart: fresh reading succeeds.
+
+Scope: supplied fixed-voltage example only. Week 2-5 extensions remain project
+work, not completed features. No physical-device compatibility is claimed.
+Windows and Linux instructions have not been executed on those platforms.
+Rerun on the recipient's machine before starting the project.
